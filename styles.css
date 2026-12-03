@@ -1,0 +1,12 @@
+* {
+    background-color:bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.ingredients,
+.steps {
+    border: 10px solid rebeccapurple;
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px;
+}
