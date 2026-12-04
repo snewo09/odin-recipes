@@ -3,6 +3,13 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+h1 {
+    text-align: center;
+}
+
+h1, h2 {
+    color: darkgreen;
+}
 .ingredients,
 .steps {
     border: 10px solid rebeccapurple;
