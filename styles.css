@@ -3,6 +3,15 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
+.flex-container {
+    display: flex;
+}
+
+.flex-container div {
+  /*  flex: 1; */
+  background-color: beige;
+}
+
 h1 {
     text-align: center;
 }
@@ -12,6 +21,7 @@ h1, h2 {
 }
 .ingredients,
 .steps {
+    width: 400px;
     border: 10px solid rebeccapurple;
     border-radius: 25px;
     padding: 10px;
